@@ -11,15 +11,24 @@ book:
   
   site-url: https://scr-ungrd.github.io/aplicacion-sig-grd
   favicon: media/favicon.png
-  sidebar:
-    style: floating
-    collapse-level: 1
-    tools:
+  # Barra superior institucional (azul UNGRD, mismo modelo de los demás sitios SCR)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "SIG en la Gestión del Riesgo"
+    background: "#222d5d"
+    foreground: "#ffffff"
+    pinned: true
+    right:
       - icon: diagram-3-fill
         href: "https://scr-ungrd.github.io/hub/"
         aria-label: "HUB SCR — portal de proyectos"
         target: _blank
         rel: noopener noreferrer
+  sidebar:
+    style: floating
+    collapse-level: 1
+    tools:
       - icon: github
         href: "https://github.com/scr-ungrd/aplicacion-sig-grd"
         aria-label: "Repositorio en GitHub"
@@ -83,6 +92,7 @@ format:
     logo: media/CUB_MARCO TEORICO SIG-1.png
     css:
       - custom.css
+      - navbar-scr.css
     include-in-header:
       - caption-bold.html
       - text: |
